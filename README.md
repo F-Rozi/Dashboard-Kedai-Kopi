@@ -4,7 +4,7 @@ Dashboard Streamlit untuk mengeksplorasi 700 transaksi sintetis kedai kopi selam
 
 ## Video demo
 
-**Google Drive** — tautan akan ditambahkan setelah video diunggah.
+[Buka video demo di Google Drive](https://drive.google.com/drive/folders/1amAIwsKnSsCmyLWnEQTwno0_PDvznO0t?usp=sharing)
 
 ## Isi proyek
 
