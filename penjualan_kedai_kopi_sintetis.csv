@@ -1,0 +1,701 @@
+id_transaksi,tanggal,cabang,kanal,produk,jumlah,diskon_persen,harga_satuan,penjualan_kotor,nilai_diskon,pendapatan
+TRX-0001,2026-08-01,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0002,2026-08-01,Buahbatu,Bawa pulang,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0003,2026-08-01,Braga,Bawa pulang,Americano,1,10,23000,23000,2300,20700
+TRX-0004,2026-08-01,Braga,Makan di tempat,Cokelat,2,0,29000,58000,0,58000
+TRX-0005,2026-08-01,Dago,Makan di tempat,Kopi Susu Gula Aren,2,15,26000,52000,7800,44200
+TRX-0006,2026-08-02,Buahbatu,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0007,2026-08-02,Dago,Makan di tempat,Cokelat,1,15,29000,29000,4350,24650
+TRX-0008,2026-08-02,Buahbatu,Makan di tempat,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0009,2026-08-02,Buahbatu,Makan di tempat,Caffe Latte,1,10,32000,32000,3200,28800
+TRX-0010,2026-08-02,Buahbatu,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0011,2026-08-02,Braga,Pesan antar,Americano,1,0,23000,23000,0,23000
+TRX-0012,2026-08-02,Dago,Pesan antar,Cokelat,1,0,29000,29000,0,29000
+TRX-0013,2026-08-02,Dago,Bawa pulang,Matcha Latte,1,15,35000,35000,5250,29750
+TRX-0014,2026-08-02,Dago,Bawa pulang,Cappuccino,2,0,31000,62000,0,62000
+TRX-0015,2026-08-03,Braga,Bawa pulang,Caffe Latte,3,0,32000,96000,0,96000
+TRX-0016,2026-08-03,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0017,2026-08-03,Buahbatu,Pesan antar,Kopi Susu Gula Aren,1,10,26000,26000,2600,23400
+TRX-0018,2026-08-03,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0019,2026-08-03,Braga,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0020,2026-08-04,Buahbatu,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0021,2026-08-04,Dago,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0022,2026-08-04,Braga,Bawa pulang,Americano,2,0,23000,46000,0,46000
+TRX-0023,2026-08-04,Buahbatu,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0024,2026-08-04,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0025,2026-08-04,Buahbatu,Makan di tempat,Americano,2,0,23000,46000,0,46000
+TRX-0026,2026-08-04,Dago,Makan di tempat,Americano,4,0,23000,92000,0,92000
+TRX-0027,2026-08-05,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0028,2026-08-05,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0029,2026-08-05,Buahbatu,Bawa pulang,Cokelat,1,15,29000,29000,4350,24650
+TRX-0030,2026-08-05,Braga,Bawa pulang,Croissant,1,0,25000,25000,0,25000
+TRX-0031,2026-08-05,Braga,Makan di tempat,Americano,3,0,23000,69000,0,69000
+TRX-0032,2026-08-05,Braga,Pesan antar,Americano,1,0,23000,23000,0,23000
+TRX-0033,2026-08-05,Buahbatu,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0034,2026-08-05,Dago,Bawa pulang,Kopi Susu Gula Aren,1,15,26000,26000,3900,22100
+TRX-0035,2026-08-06,Braga,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0036,2026-08-06,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0037,2026-08-06,Braga,Bawa pulang,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0038,2026-08-06,Buahbatu,Pesan antar,Matcha Latte,3,15,35000,105000,15750,89250
+TRX-0039,2026-08-06,Braga,Bawa pulang,Cappuccino,2,0,31000,62000,0,62000
+TRX-0040,2026-08-06,Dago,Pesan antar,Matcha Latte,1,15,35000,35000,5250,29750
+TRX-0041,2026-08-06,Dago,Makan di tempat,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0042,2026-08-06,Dago,Pesan antar,Americano,1,0,23000,23000,0,23000
+TRX-0043,2026-08-06,Buahbatu,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0044,2026-08-07,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0045,2026-08-07,Dago,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0046,2026-08-07,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0047,2026-08-08,Buahbatu,Makan di tempat,Cokelat,3,0,29000,87000,0,87000
+TRX-0048,2026-08-08,Braga,Pesan antar,Matcha Latte,1,10,35000,35000,3500,31500
+TRX-0049,2026-08-09,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0050,2026-08-09,Braga,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0051,2026-08-09,Braga,Pesan antar,Caffe Latte,1,15,32000,32000,4800,27200
+TRX-0052,2026-08-09,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0053,2026-08-09,Dago,Bawa pulang,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0054,2026-08-09,Dago,Makan di tempat,Americano,2,0,23000,46000,0,46000
+TRX-0055,2026-08-09,Dago,Bawa pulang,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0056,2026-08-09,Dago,Pesan antar,Caffe Latte,1,15,32000,32000,4800,27200
+TRX-0057,2026-08-09,Braga,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0058,2026-08-09,Dago,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0059,2026-08-09,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0060,2026-08-10,Braga,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0061,2026-08-10,Dago,Makan di tempat,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0062,2026-08-10,Braga,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0063,2026-08-10,Braga,Bawa pulang,Kopi Susu Gula Aren,3,15,26000,78000,11700,66300
+TRX-0064,2026-08-10,Braga,Pesan antar,Americano,2,0,23000,46000,0,46000
+TRX-0065,2026-08-10,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0066,2026-08-11,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0067,2026-08-11,Braga,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0068,2026-08-11,Buahbatu,Pesan antar,Cappuccino,2,15,31000,62000,9300,52700
+TRX-0069,2026-08-11,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0070,2026-08-11,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0071,2026-08-11,Dago,Pesan antar,Americano,1,15,23000,23000,3450,19550
+TRX-0072,2026-08-11,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0073,2026-08-11,Buahbatu,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0074,2026-08-11,Dago,Pesan antar,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0075,2026-08-11,Buahbatu,Bawa pulang,Americano,1,10,23000,23000,2300,20700
+TRX-0076,2026-08-12,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0077,2026-08-12,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0078,2026-08-12,Dago,Makan di tempat,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0079,2026-08-12,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0080,2026-08-12,Dago,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0081,2026-08-12,Buahbatu,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0082,2026-08-12,Dago,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0083,2026-08-12,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0084,2026-08-13,Braga,Pesan antar,Cappuccino,1,10,31000,31000,3100,27900
+TRX-0085,2026-08-13,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0086,2026-08-13,Braga,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0087,2026-08-13,Dago,Makan di tempat,Cappuccino,3,15,31000,93000,13950,79050
+TRX-0088,2026-08-13,Dago,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0089,2026-08-13,Dago,Makan di tempat,Matcha Latte,3,0,35000,105000,0,105000
+TRX-0090,2026-08-13,Braga,Pesan antar,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0091,2026-08-13,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0092,2026-08-13,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0093,2026-08-14,Dago,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0094,2026-08-14,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0095,2026-08-14,Dago,Pesan antar,Americano,1,10,23000,23000,2300,20700
+TRX-0096,2026-08-14,Braga,Makan di tempat,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0097,2026-08-14,Dago,Pesan antar,Matcha Latte,1,10,35000,35000,3500,31500
+TRX-0098,2026-08-14,Dago,Pesan antar,Cappuccino,2,15,31000,62000,9300,52700
+TRX-0099,2026-08-14,Buahbatu,Pesan antar,Matcha Latte,2,15,35000,70000,10500,59500
+TRX-0100,2026-08-14,Dago,Makan di tempat,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0101,2026-08-15,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0102,2026-08-15,Braga,Pesan antar,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0103,2026-08-15,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0104,2026-08-15,Buahbatu,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0105,2026-08-15,Dago,Pesan antar,Americano,2,0,23000,46000,0,46000
+TRX-0106,2026-08-15,Braga,Makan di tempat,Americano,2,0,23000,46000,0,46000
+TRX-0107,2026-08-15,Dago,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0108,2026-08-15,Braga,Makan di tempat,Cokelat,2,0,29000,58000,0,58000
+TRX-0109,2026-08-15,Dago,Makan di tempat,Croissant,3,0,25000,75000,0,75000
+TRX-0110,2026-08-15,Braga,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0111,2026-08-15,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0112,2026-08-15,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0113,2026-08-15,Dago,Pesan antar,Cappuccino,2,10,31000,62000,6200,55800
+TRX-0114,2026-08-15,Braga,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0115,2026-08-15,Braga,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0116,2026-08-16,Dago,Bawa pulang,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0117,2026-08-16,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0118,2026-08-16,Buahbatu,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0119,2026-08-16,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0120,2026-08-16,Buahbatu,Bawa pulang,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0121,2026-08-16,Buahbatu,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0122,2026-08-16,Buahbatu,Bawa pulang,Cappuccino,3,0,31000,93000,0,93000
+TRX-0123,2026-08-16,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0124,2026-08-16,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0125,2026-08-17,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0126,2026-08-17,Buahbatu,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0127,2026-08-17,Dago,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0128,2026-08-17,Dago,Pesan antar,Cappuccino,1,0,31000,31000,0,31000
+TRX-0129,2026-08-17,Dago,Bawa pulang,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0130,2026-08-17,Braga,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0131,2026-08-18,Braga,Pesan antar,Croissant,1,0,25000,25000,0,25000
+TRX-0132,2026-08-18,Dago,Makan di tempat,Caffe Latte,1,15,32000,32000,4800,27200
+TRX-0133,2026-08-18,Braga,Bawa pulang,Caffe Latte,3,0,32000,96000,0,96000
+TRX-0134,2026-08-18,Braga,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0135,2026-08-18,Braga,Bawa pulang,Croissant,1,0,25000,25000,0,25000
+TRX-0136,2026-08-18,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0137,2026-08-18,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0138,2026-08-19,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0139,2026-08-19,Buahbatu,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0140,2026-08-19,Braga,Pesan antar,Cappuccino,2,0,31000,62000,0,62000
+TRX-0141,2026-08-19,Braga,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0142,2026-08-20,Braga,Makan di tempat,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0143,2026-08-20,Dago,Pesan antar,Americano,1,0,23000,23000,0,23000
+TRX-0144,2026-08-20,Buahbatu,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0145,2026-08-20,Dago,Pesan antar,Kopi Susu Gula Aren,1,10,26000,26000,2600,23400
+TRX-0146,2026-08-20,Dago,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0147,2026-08-21,Braga,Pesan antar,Cappuccino,1,0,31000,31000,0,31000
+TRX-0148,2026-08-21,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0149,2026-08-21,Braga,Pesan antar,Kopi Susu Gula Aren,3,10,26000,78000,7800,70200
+TRX-0150,2026-08-21,Buahbatu,Bawa pulang,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0151,2026-08-21,Dago,Makan di tempat,Matcha Latte,2,0,35000,70000,0,70000
+TRX-0152,2026-08-21,Braga,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0153,2026-08-21,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0154,2026-08-21,Braga,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0155,2026-08-22,Braga,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0156,2026-08-22,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0157,2026-08-23,Braga,Pesan antar,Croissant,1,0,25000,25000,0,25000
+TRX-0158,2026-08-23,Dago,Pesan antar,Matcha Latte,1,10,35000,35000,3500,31500
+TRX-0159,2026-08-23,Braga,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0160,2026-08-23,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0161,2026-08-24,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0162,2026-08-24,Buahbatu,Pesan antar,Americano,1,0,23000,23000,0,23000
+TRX-0163,2026-08-24,Dago,Makan di tempat,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0164,2026-08-24,Braga,Makan di tempat,Matcha Latte,2,0,35000,70000,0,70000
+TRX-0165,2026-08-24,Buahbatu,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0166,2026-08-24,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0167,2026-08-24,Dago,Pesan antar,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0168,2026-08-24,Buahbatu,Pesan antar,Croissant,1,0,25000,25000,0,25000
+TRX-0169,2026-08-24,Dago,Pesan antar,Matcha Latte,1,10,35000,35000,3500,31500
+TRX-0170,2026-08-24,Braga,Bawa pulang,Matcha Latte,2,0,35000,70000,0,70000
+TRX-0171,2026-08-25,Buahbatu,Makan di tempat,Cappuccino,2,0,31000,62000,0,62000
+TRX-0172,2026-08-25,Braga,Bawa pulang,Cokelat,2,0,29000,58000,0,58000
+TRX-0173,2026-08-25,Dago,Bawa pulang,Cokelat,2,0,29000,58000,0,58000
+TRX-0174,2026-08-25,Dago,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0175,2026-08-25,Braga,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0176,2026-08-26,Braga,Makan di tempat,Americano,2,0,23000,46000,0,46000
+TRX-0177,2026-08-26,Dago,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0178,2026-08-26,Buahbatu,Bawa pulang,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0179,2026-08-27,Buahbatu,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0180,2026-08-27,Dago,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0181,2026-08-28,Buahbatu,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0182,2026-08-28,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0183,2026-08-28,Dago,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0184,2026-08-28,Dago,Bawa pulang,Cokelat,2,0,29000,58000,0,58000
+TRX-0185,2026-08-28,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0186,2026-08-29,Buahbatu,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0187,2026-08-29,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0188,2026-08-29,Dago,Pesan antar,Cokelat,1,15,29000,29000,4350,24650
+TRX-0189,2026-08-29,Braga,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0190,2026-08-29,Dago,Pesan antar,Americano,2,10,23000,46000,4600,41400
+TRX-0191,2026-08-29,Braga,Bawa pulang,Matcha Latte,1,10,35000,35000,3500,31500
+TRX-0192,2026-08-29,Braga,Bawa pulang,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0193,2026-08-29,Dago,Pesan antar,Cappuccino,1,0,31000,31000,0,31000
+TRX-0194,2026-08-30,Dago,Bawa pulang,Croissant,1,0,25000,25000,0,25000
+TRX-0195,2026-08-30,Dago,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0196,2026-08-30,Buahbatu,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0197,2026-08-30,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0198,2026-08-30,Buahbatu,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0199,2026-08-30,Dago,Makan di tempat,Matcha Latte,3,0,35000,105000,0,105000
+TRX-0200,2026-08-30,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0201,2026-08-30,Buahbatu,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0202,2026-08-30,Braga,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0203,2026-08-30,Buahbatu,Makan di tempat,Cokelat,1,15,29000,29000,4350,24650
+TRX-0204,2026-08-31,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0205,2026-08-31,Braga,Makan di tempat,Americano,4,10,23000,92000,9200,82800
+TRX-0206,2026-08-31,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0207,2026-08-31,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0208,2026-08-31,Braga,Bawa pulang,Kopi Susu Gula Aren,2,15,26000,52000,7800,44200
+TRX-0209,2026-08-31,Braga,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0210,2026-08-31,Buahbatu,Pesan antar,Cappuccino,2,10,31000,62000,6200,55800
+TRX-0211,2026-08-31,Dago,Makan di tempat,Cappuccino,2,10,31000,62000,6200,55800
+TRX-0212,2026-08-31,Braga,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0213,2026-08-31,Dago,Makan di tempat,Matcha Latte,2,10,35000,70000,7000,63000
+TRX-0214,2026-09-01,Braga,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0215,2026-09-01,Buahbatu,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0216,2026-09-01,Dago,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0217,2026-09-01,Braga,Bawa pulang,Americano,1,15,23000,23000,3450,19550
+TRX-0218,2026-09-01,Buahbatu,Pesan antar,Americano,4,10,23000,92000,9200,82800
+TRX-0219,2026-09-01,Dago,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0220,2026-09-01,Braga,Bawa pulang,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0221,2026-09-01,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0222,2026-09-01,Dago,Makan di tempat,Cokelat,3,0,29000,87000,0,87000
+TRX-0223,2026-09-02,Braga,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0224,2026-09-02,Dago,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0225,2026-09-02,Dago,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0226,2026-09-02,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0227,2026-09-02,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0228,2026-09-03,Braga,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0229,2026-09-03,Dago,Makan di tempat,Cappuccino,2,0,31000,62000,0,62000
+TRX-0230,2026-09-03,Dago,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0231,2026-09-03,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0232,2026-09-03,Buahbatu,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0233,2026-09-03,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0234,2026-09-03,Braga,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0235,2026-09-04,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0236,2026-09-04,Buahbatu,Makan di tempat,Cappuccino,2,0,31000,62000,0,62000
+TRX-0237,2026-09-04,Dago,Makan di tempat,Caffe Latte,3,0,32000,96000,0,96000
+TRX-0238,2026-09-04,Braga,Bawa pulang,Cappuccino,3,0,31000,93000,0,93000
+TRX-0239,2026-09-04,Dago,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0240,2026-09-04,Braga,Makan di tempat,Cappuccino,2,0,31000,62000,0,62000
+TRX-0241,2026-09-05,Dago,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0242,2026-09-05,Dago,Bawa pulang,Croissant,2,0,25000,50000,0,50000
+TRX-0243,2026-09-05,Braga,Makan di tempat,Croissant,2,0,25000,50000,0,50000
+TRX-0244,2026-09-05,Braga,Makan di tempat,Matcha Latte,2,15,35000,70000,10500,59500
+TRX-0245,2026-09-06,Braga,Pesan antar,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0246,2026-09-06,Buahbatu,Pesan antar,Americano,1,15,23000,23000,3450,19550
+TRX-0247,2026-09-06,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0248,2026-09-06,Dago,Bawa pulang,Matcha Latte,2,15,35000,70000,10500,59500
+TRX-0249,2026-09-06,Braga,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0250,2026-09-06,Buahbatu,Makan di tempat,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0251,2026-09-06,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0252,2026-09-06,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0253,2026-09-07,Buahbatu,Pesan antar,Americano,1,0,23000,23000,0,23000
+TRX-0254,2026-09-07,Braga,Makan di tempat,Croissant,2,0,25000,50000,0,50000
+TRX-0255,2026-09-07,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0256,2026-09-07,Dago,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0257,2026-09-07,Buahbatu,Pesan antar,Kopi Susu Gula Aren,3,15,26000,78000,11700,66300
+TRX-0258,2026-09-07,Braga,Bawa pulang,Kopi Susu Gula Aren,1,10,26000,26000,2600,23400
+TRX-0259,2026-09-07,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0260,2026-09-07,Buahbatu,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0261,2026-09-07,Braga,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0262,2026-09-07,Buahbatu,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0263,2026-09-08,Braga,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0264,2026-09-08,Braga,Bawa pulang,Kopi Susu Gula Aren,1,15,26000,26000,3900,22100
+TRX-0265,2026-09-08,Buahbatu,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0266,2026-09-08,Dago,Makan di tempat,Caffe Latte,1,10,32000,32000,3200,28800
+TRX-0267,2026-09-08,Braga,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0268,2026-09-09,Dago,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0269,2026-09-09,Dago,Pesan antar,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0270,2026-09-09,Dago,Makan di tempat,Matcha Latte,2,0,35000,70000,0,70000
+TRX-0271,2026-09-09,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0272,2026-09-09,Braga,Makan di tempat,Americano,2,0,23000,46000,0,46000
+TRX-0273,2026-09-09,Braga,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0274,2026-09-10,Buahbatu,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0275,2026-09-10,Dago,Makan di tempat,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0276,2026-09-10,Buahbatu,Pesan antar,Kopi Susu Gula Aren,2,10,26000,52000,5200,46800
+TRX-0277,2026-09-10,Braga,Bawa pulang,Croissant,3,0,25000,75000,0,75000
+TRX-0278,2026-09-11,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0279,2026-09-11,Dago,Bawa pulang,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0280,2026-09-11,Buahbatu,Pesan antar,Cokelat,1,0,29000,29000,0,29000
+TRX-0281,2026-09-11,Buahbatu,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0282,2026-09-11,Dago,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0283,2026-09-11,Braga,Bawa pulang,Croissant,1,0,25000,25000,0,25000
+TRX-0284,2026-09-11,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,1,10,26000,26000,2600,23400
+TRX-0285,2026-09-11,Buahbatu,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0286,2026-09-12,Braga,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0287,2026-09-12,Braga,Pesan antar,Kopi Susu Gula Aren,1,10,26000,26000,2600,23400
+TRX-0288,2026-09-12,Buahbatu,Makan di tempat,Matcha Latte,2,0,35000,70000,0,70000
+TRX-0289,2026-09-12,Dago,Makan di tempat,Cappuccino,1,10,31000,31000,3100,27900
+TRX-0290,2026-09-12,Buahbatu,Makan di tempat,Americano,1,15,23000,23000,3450,19550
+TRX-0291,2026-09-12,Braga,Bawa pulang,Kopi Susu Gula Aren,2,10,26000,52000,5200,46800
+TRX-0292,2026-09-12,Dago,Makan di tempat,Cappuccino,2,15,31000,62000,9300,52700
+TRX-0293,2026-09-13,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0294,2026-09-13,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0295,2026-09-13,Braga,Makan di tempat,Cokelat,2,0,29000,58000,0,58000
+TRX-0296,2026-09-13,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0297,2026-09-13,Dago,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0298,2026-09-13,Braga,Makan di tempat,Caffe Latte,3,0,32000,96000,0,96000
+TRX-0299,2026-09-13,Dago,Pesan antar,Americano,1,15,23000,23000,3450,19550
+TRX-0300,2026-09-13,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0301,2026-09-13,Braga,Bawa pulang,Americano,3,0,23000,69000,0,69000
+TRX-0302,2026-09-13,Buahbatu,Pesan antar,Cokelat,1,0,29000,29000,0,29000
+TRX-0303,2026-09-13,Buahbatu,Bawa pulang,Cappuccino,1,0,31000,31000,0,31000
+TRX-0304,2026-09-14,Dago,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0305,2026-09-14,Braga,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0306,2026-09-14,Dago,Bawa pulang,Matcha Latte,3,10,35000,105000,10500,94500
+TRX-0307,2026-09-14,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0308,2026-09-14,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0309,2026-09-14,Braga,Pesan antar,Cokelat,2,15,29000,58000,8700,49300
+TRX-0310,2026-09-14,Dago,Bawa pulang,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0311,2026-09-14,Buahbatu,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0312,2026-09-15,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0313,2026-09-15,Braga,Makan di tempat,Americano,3,0,23000,69000,0,69000
+TRX-0314,2026-09-15,Braga,Makan di tempat,Croissant,2,0,25000,50000,0,50000
+TRX-0315,2026-09-15,Dago,Pesan antar,Kopi Susu Gula Aren,2,15,26000,52000,7800,44200
+TRX-0316,2026-09-15,Buahbatu,Bawa pulang,Matcha Latte,1,15,35000,35000,5250,29750
+TRX-0317,2026-09-15,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0318,2026-09-16,Braga,Makan di tempat,Caffe Latte,1,10,32000,32000,3200,28800
+TRX-0319,2026-09-16,Braga,Makan di tempat,Americano,2,0,23000,46000,0,46000
+TRX-0320,2026-09-16,Braga,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0321,2026-09-16,Braga,Makan di tempat,Caffe Latte,1,10,32000,32000,3200,28800
+TRX-0322,2026-09-16,Buahbatu,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0323,2026-09-16,Braga,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0324,2026-09-16,Braga,Pesan antar,Croissant,1,0,25000,25000,0,25000
+TRX-0325,2026-09-16,Buahbatu,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0326,2026-09-17,Braga,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0327,2026-09-17,Buahbatu,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0328,2026-09-17,Dago,Bawa pulang,Cappuccino,1,0,31000,31000,0,31000
+TRX-0329,2026-09-17,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0330,2026-09-17,Buahbatu,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0331,2026-09-17,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0332,2026-09-17,Dago,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0333,2026-09-17,Dago,Bawa pulang,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0334,2026-09-17,Braga,Pesan antar,Cappuccino,1,10,31000,31000,3100,27900
+TRX-0335,2026-09-18,Braga,Pesan antar,Caffe Latte,4,15,32000,128000,19200,108800
+TRX-0336,2026-09-18,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,15,26000,26000,3900,22100
+TRX-0337,2026-09-18,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0338,2026-09-18,Dago,Pesan antar,Caffe Latte,3,0,32000,96000,0,96000
+TRX-0339,2026-09-18,Buahbatu,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0340,2026-09-18,Dago,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0341,2026-09-19,Dago,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0342,2026-09-19,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0343,2026-09-19,Braga,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0344,2026-09-19,Dago,Makan di tempat,Cappuccino,1,15,31000,31000,4650,26350
+TRX-0345,2026-09-19,Dago,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0346,2026-09-19,Dago,Makan di tempat,Matcha Latte,4,0,35000,140000,0,140000
+TRX-0347,2026-09-19,Braga,Pesan antar,Cappuccino,1,10,31000,31000,3100,27900
+TRX-0348,2026-09-19,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0349,2026-09-19,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0350,2026-09-19,Braga,Pesan antar,Matcha Latte,1,15,35000,35000,5250,29750
+TRX-0351,2026-09-19,Buahbatu,Makan di tempat,Americano,2,0,23000,46000,0,46000
+TRX-0352,2026-09-20,Braga,Bawa pulang,Cappuccino,1,0,31000,31000,0,31000
+TRX-0353,2026-09-20,Buahbatu,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0354,2026-09-20,Braga,Makan di tempat,Cokelat,2,0,29000,58000,0,58000
+TRX-0355,2026-09-20,Braga,Bawa pulang,Cokelat,2,0,29000,58000,0,58000
+TRX-0356,2026-09-20,Braga,Pesan antar,Croissant,1,15,25000,25000,3750,21250
+TRX-0357,2026-09-20,Dago,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0358,2026-09-20,Braga,Bawa pulang,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0359,2026-09-21,Dago,Bawa pulang,Cappuccino,2,0,31000,62000,0,62000
+TRX-0360,2026-09-21,Braga,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0361,2026-09-21,Dago,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0362,2026-09-21,Braga,Bawa pulang,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0363,2026-09-21,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0364,2026-09-22,Dago,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0365,2026-09-22,Braga,Makan di tempat,Matcha Latte,3,0,35000,105000,0,105000
+TRX-0366,2026-09-22,Dago,Bawa pulang,Kopi Susu Gula Aren,1,15,26000,26000,3900,22100
+TRX-0367,2026-09-22,Braga,Pesan antar,Cappuccino,1,15,31000,31000,4650,26350
+TRX-0368,2026-09-22,Dago,Makan di tempat,Cokelat,2,0,29000,58000,0,58000
+TRX-0369,2026-09-22,Braga,Makan di tempat,Americano,2,0,23000,46000,0,46000
+TRX-0370,2026-09-23,Dago,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0371,2026-09-23,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0372,2026-09-24,Dago,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0373,2026-09-24,Braga,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0374,2026-09-24,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0375,2026-09-24,Buahbatu,Makan di tempat,Americano,3,0,23000,69000,0,69000
+TRX-0376,2026-09-24,Braga,Pesan antar,Americano,1,10,23000,23000,2300,20700
+TRX-0377,2026-09-24,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0378,2026-09-24,Braga,Makan di tempat,Americano,3,0,23000,69000,0,69000
+TRX-0379,2026-09-24,Braga,Makan di tempat,Cokelat,3,10,29000,87000,8700,78300
+TRX-0380,2026-09-24,Braga,Makan di tempat,Matcha Latte,2,0,35000,70000,0,70000
+TRX-0381,2026-09-24,Dago,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0382,2026-09-24,Braga,Bawa pulang,Caffe Latte,3,0,32000,96000,0,96000
+TRX-0383,2026-09-25,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0384,2026-09-25,Braga,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0385,2026-09-25,Braga,Pesan antar,Cappuccino,1,10,31000,31000,3100,27900
+TRX-0386,2026-09-25,Dago,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0387,2026-09-26,Buahbatu,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0388,2026-09-26,Dago,Bawa pulang,Americano,2,0,23000,46000,0,46000
+TRX-0389,2026-09-26,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0390,2026-09-26,Braga,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0391,2026-09-26,Braga,Pesan antar,Matcha Latte,1,15,35000,35000,5250,29750
+TRX-0392,2026-09-26,Braga,Bawa pulang,Cappuccino,1,0,31000,31000,0,31000
+TRX-0393,2026-09-26,Braga,Bawa pulang,Cappuccino,1,0,31000,31000,0,31000
+TRX-0394,2026-09-26,Braga,Pesan antar,Americano,1,0,23000,23000,0,23000
+TRX-0395,2026-09-26,Buahbatu,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0396,2026-09-27,Braga,Makan di tempat,Caffe Latte,4,0,32000,128000,0,128000
+TRX-0397,2026-09-27,Braga,Makan di tempat,Cappuccino,2,0,31000,62000,0,62000
+TRX-0398,2026-09-27,Dago,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0399,2026-09-27,Dago,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0400,2026-09-27,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0401,2026-09-27,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0402,2026-09-27,Dago,Pesan antar,Americano,1,0,23000,23000,0,23000
+TRX-0403,2026-09-27,Buahbatu,Makan di tempat,Americano,2,0,23000,46000,0,46000
+TRX-0404,2026-09-27,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0405,2026-09-27,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0406,2026-09-27,Dago,Pesan antar,Kopi Susu Gula Aren,2,10,26000,52000,5200,46800
+TRX-0407,2026-09-27,Braga,Pesan antar,Matcha Latte,3,0,35000,105000,0,105000
+TRX-0408,2026-09-27,Dago,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0409,2026-09-27,Buahbatu,Bawa pulang,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0410,2026-09-28,Braga,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0411,2026-09-28,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0412,2026-09-28,Dago,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0413,2026-09-28,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0414,2026-09-28,Dago,Pesan antar,Americano,1,10,23000,23000,2300,20700
+TRX-0415,2026-09-28,Dago,Makan di tempat,Croissant,2,0,25000,50000,0,50000
+TRX-0416,2026-09-28,Braga,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0417,2026-09-28,Buahbatu,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0418,2026-09-29,Dago,Makan di tempat,Matcha Latte,2,10,35000,70000,7000,63000
+TRX-0419,2026-09-29,Dago,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0420,2026-09-29,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,2,10,26000,52000,5200,46800
+TRX-0421,2026-09-29,Braga,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0422,2026-09-30,Dago,Bawa pulang,Croissant,2,0,25000,50000,0,50000
+TRX-0423,2026-09-30,Dago,Bawa pulang,Cappuccino,1,0,31000,31000,0,31000
+TRX-0424,2026-09-30,Buahbatu,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0425,2026-09-30,Braga,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0426,2026-09-30,Buahbatu,Pesan antar,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0427,2026-10-01,Buahbatu,Pesan antar,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0428,2026-10-01,Braga,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0429,2026-10-01,Braga,Makan di tempat,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0430,2026-10-01,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0431,2026-10-01,Dago,Makan di tempat,Cappuccino,2,0,31000,62000,0,62000
+TRX-0432,2026-10-01,Dago,Bawa pulang,Americano,1,15,23000,23000,3450,19550
+TRX-0433,2026-10-01,Dago,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0434,2026-10-01,Buahbatu,Pesan antar,Matcha Latte,2,0,35000,70000,0,70000
+TRX-0435,2026-10-01,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0436,2026-10-02,Buahbatu,Pesan antar,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0437,2026-10-02,Buahbatu,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0438,2026-10-02,Braga,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0439,2026-10-02,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0440,2026-10-02,Braga,Bawa pulang,Croissant,1,15,25000,25000,3750,21250
+TRX-0441,2026-10-02,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0442,2026-10-02,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0443,2026-10-02,Dago,Pesan antar,Cappuccino,1,0,31000,31000,0,31000
+TRX-0444,2026-10-02,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0445,2026-10-02,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0446,2026-10-03,Dago,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0447,2026-10-03,Buahbatu,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0448,2026-10-03,Dago,Makan di tempat,Kopi Susu Gula Aren,2,15,26000,52000,7800,44200
+TRX-0449,2026-10-03,Braga,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0450,2026-10-03,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0451,2026-10-03,Dago,Makan di tempat,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0452,2026-10-03,Dago,Pesan antar,Kopi Susu Gula Aren,1,10,26000,26000,2600,23400
+TRX-0453,2026-10-03,Buahbatu,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0454,2026-10-03,Dago,Bawa pulang,Cokelat,2,0,29000,58000,0,58000
+TRX-0455,2026-10-03,Buahbatu,Bawa pulang,Cappuccino,1,15,31000,31000,4650,26350
+TRX-0456,2026-10-03,Dago,Bawa pulang,Americano,1,15,23000,23000,3450,19550
+TRX-0457,2026-10-03,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0458,2026-10-03,Dago,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0459,2026-10-04,Dago,Pesan antar,Cokelat,1,15,29000,29000,4350,24650
+TRX-0460,2026-10-04,Dago,Pesan antar,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0461,2026-10-04,Dago,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0462,2026-10-04,Braga,Pesan antar,Matcha Latte,1,15,35000,35000,5250,29750
+TRX-0463,2026-10-04,Braga,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0464,2026-10-04,Dago,Bawa pulang,Americano,1,15,23000,23000,3450,19550
+TRX-0465,2026-10-04,Braga,Pesan antar,Kopi Susu Gula Aren,1,10,26000,26000,2600,23400
+TRX-0466,2026-10-04,Dago,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0467,2026-10-04,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0468,2026-10-04,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0469,2026-10-04,Buahbatu,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0470,2026-10-04,Braga,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0471,2026-10-04,Braga,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0472,2026-10-05,Dago,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0473,2026-10-05,Buahbatu,Bawa pulang,Matcha Latte,2,15,35000,70000,10500,59500
+TRX-0474,2026-10-05,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0475,2026-10-05,Braga,Bawa pulang,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0476,2026-10-05,Buahbatu,Bawa pulang,Americano,2,0,23000,46000,0,46000
+TRX-0477,2026-10-05,Braga,Bawa pulang,Croissant,2,0,25000,50000,0,50000
+TRX-0478,2026-10-05,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0479,2026-10-06,Dago,Pesan antar,Americano,4,10,23000,92000,9200,82800
+TRX-0480,2026-10-06,Buahbatu,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0481,2026-10-06,Dago,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0482,2026-10-06,Braga,Bawa pulang,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0483,2026-10-07,Buahbatu,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0484,2026-10-07,Buahbatu,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0485,2026-10-07,Dago,Makan di tempat,Cappuccino,2,0,31000,62000,0,62000
+TRX-0486,2026-10-07,Braga,Pesan antar,Croissant,3,10,25000,75000,7500,67500
+TRX-0487,2026-10-07,Braga,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0488,2026-10-07,Buahbatu,Pesan antar,Caffe Latte,1,15,32000,32000,4800,27200
+TRX-0489,2026-10-07,Dago,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0490,2026-10-07,Dago,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0491,2026-10-07,Braga,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0492,2026-10-07,Buahbatu,Pesan antar,Kopi Susu Gula Aren,1,15,26000,26000,3900,22100
+TRX-0493,2026-10-08,Braga,Bawa pulang,Americano,1,10,23000,23000,2300,20700
+TRX-0494,2026-10-08,Buahbatu,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0495,2026-10-08,Buahbatu,Makan di tempat,Matcha Latte,2,0,35000,70000,0,70000
+TRX-0496,2026-10-08,Braga,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0497,2026-10-08,Braga,Bawa pulang,Cappuccino,1,0,31000,31000,0,31000
+TRX-0498,2026-10-08,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0499,2026-10-08,Dago,Pesan antar,Croissant,2,15,25000,50000,7500,42500
+TRX-0500,2026-10-09,Buahbatu,Pesan antar,Matcha Latte,1,10,35000,35000,3500,31500
+TRX-0501,2026-10-09,Dago,Pesan antar,Croissant,2,15,25000,50000,7500,42500
+TRX-0502,2026-10-09,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0503,2026-10-09,Dago,Makan di tempat,Cappuccino,1,10,31000,31000,3100,27900
+TRX-0504,2026-10-09,Braga,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0505,2026-10-09,Braga,Bawa pulang,Matcha Latte,2,0,35000,70000,0,70000
+TRX-0506,2026-10-10,Braga,Pesan antar,Kopi Susu Gula Aren,1,10,26000,26000,2600,23400
+TRX-0507,2026-10-10,Buahbatu,Makan di tempat,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0508,2026-10-10,Dago,Pesan antar,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0509,2026-10-10,Buahbatu,Makan di tempat,Caffe Latte,3,0,32000,96000,0,96000
+TRX-0510,2026-10-10,Dago,Bawa pulang,Caffe Latte,3,0,32000,96000,0,96000
+TRX-0511,2026-10-10,Dago,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0512,2026-10-10,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0513,2026-10-10,Dago,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0514,2026-10-10,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0515,2026-10-10,Dago,Makan di tempat,Cappuccino,2,10,31000,62000,6200,55800
+TRX-0516,2026-10-11,Dago,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0517,2026-10-11,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0518,2026-10-11,Dago,Pesan antar,Cappuccino,2,15,31000,62000,9300,52700
+TRX-0519,2026-10-11,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0520,2026-10-11,Buahbatu,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0521,2026-10-11,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0522,2026-10-11,Buahbatu,Makan di tempat,Cappuccino,2,0,31000,62000,0,62000
+TRX-0523,2026-10-11,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0524,2026-10-11,Buahbatu,Bawa pulang,Croissant,1,10,25000,25000,2500,22500
+TRX-0525,2026-10-12,Buahbatu,Pesan antar,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0526,2026-10-12,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0527,2026-10-12,Dago,Pesan antar,Caffe Latte,3,15,32000,96000,14400,81600
+TRX-0528,2026-10-12,Buahbatu,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0529,2026-10-12,Buahbatu,Bawa pulang,Americano,4,0,23000,92000,0,92000
+TRX-0530,2026-10-12,Braga,Bawa pulang,Cokelat,2,0,29000,58000,0,58000
+TRX-0531,2026-10-12,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0532,2026-10-12,Dago,Makan di tempat,Americano,2,0,23000,46000,0,46000
+TRX-0533,2026-10-13,Braga,Makan di tempat,Matcha Latte,4,0,35000,140000,0,140000
+TRX-0534,2026-10-13,Braga,Makan di tempat,Caffe Latte,4,0,32000,128000,0,128000
+TRX-0535,2026-10-13,Braga,Makan di tempat,Cokelat,3,0,29000,87000,0,87000
+TRX-0536,2026-10-13,Braga,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0537,2026-10-13,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0538,2026-10-13,Dago,Pesan antar,Croissant,2,0,25000,50000,0,50000
+TRX-0539,2026-10-13,Buahbatu,Pesan antar,Kopi Susu Gula Aren,1,10,26000,26000,2600,23400
+TRX-0540,2026-10-13,Braga,Pesan antar,Americano,3,15,23000,69000,10350,58650
+TRX-0541,2026-10-13,Dago,Pesan antar,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0542,2026-10-13,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0543,2026-10-13,Buahbatu,Makan di tempat,Croissant,3,0,25000,75000,0,75000
+TRX-0544,2026-10-13,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0545,2026-10-13,Dago,Pesan antar,Cappuccino,1,0,31000,31000,0,31000
+TRX-0546,2026-10-13,Buahbatu,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0547,2026-10-13,Buahbatu,Pesan antar,Americano,2,15,23000,46000,6900,39100
+TRX-0548,2026-10-13,Dago,Bawa pulang,Americano,2,0,23000,46000,0,46000
+TRX-0549,2026-10-13,Buahbatu,Bawa pulang,Cappuccino,1,0,31000,31000,0,31000
+TRX-0550,2026-10-14,Buahbatu,Makan di tempat,Croissant,2,0,25000,50000,0,50000
+TRX-0551,2026-10-14,Braga,Pesan antar,Matcha Latte,2,15,35000,70000,10500,59500
+TRX-0552,2026-10-14,Buahbatu,Makan di tempat,Croissant,1,15,25000,25000,3750,21250
+TRX-0553,2026-10-14,Dago,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0554,2026-10-14,Braga,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0555,2026-10-14,Braga,Bawa pulang,Americano,2,0,23000,46000,0,46000
+TRX-0556,2026-10-14,Dago,Makan di tempat,Americano,1,10,23000,23000,2300,20700
+TRX-0557,2026-10-14,Buahbatu,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0558,2026-10-15,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0559,2026-10-15,Braga,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0560,2026-10-15,Dago,Makan di tempat,Kopi Susu Gula Aren,4,0,26000,104000,0,104000
+TRX-0561,2026-10-15,Braga,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0562,2026-10-15,Braga,Pesan antar,Kopi Susu Gula Aren,1,15,26000,26000,3900,22100
+TRX-0563,2026-10-15,Dago,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0564,2026-10-15,Buahbatu,Bawa pulang,Cappuccino,1,0,31000,31000,0,31000
+TRX-0565,2026-10-15,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0566,2026-10-15,Braga,Pesan antar,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0567,2026-10-15,Braga,Bawa pulang,Cokelat,2,0,29000,58000,0,58000
+TRX-0568,2026-10-15,Buahbatu,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0569,2026-10-16,Dago,Bawa pulang,Croissant,1,0,25000,25000,0,25000
+TRX-0570,2026-10-16,Dago,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0571,2026-10-16,Buahbatu,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0572,2026-10-16,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0573,2026-10-16,Braga,Makan di tempat,Cappuccino,2,0,31000,62000,0,62000
+TRX-0574,2026-10-16,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0575,2026-10-16,Braga,Bawa pulang,Americano,1,15,23000,23000,3450,19550
+TRX-0576,2026-10-17,Buahbatu,Pesan antar,Cappuccino,1,0,31000,31000,0,31000
+TRX-0577,2026-10-17,Dago,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0578,2026-10-17,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0579,2026-10-17,Buahbatu,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0580,2026-10-17,Braga,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0581,2026-10-17,Buahbatu,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0582,2026-10-17,Dago,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0583,2026-10-17,Braga,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0584,2026-10-17,Braga,Pesan antar,Cokelat,1,0,29000,29000,0,29000
+TRX-0585,2026-10-17,Dago,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0586,2026-10-18,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0587,2026-10-18,Dago,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0588,2026-10-18,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0589,2026-10-18,Dago,Bawa pulang,Americano,2,0,23000,46000,0,46000
+TRX-0590,2026-10-18,Buahbatu,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0591,2026-10-18,Dago,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0592,2026-10-18,Dago,Makan di tempat,Kopi Susu Gula Aren,1,15,26000,26000,3900,22100
+TRX-0593,2026-10-18,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0594,2026-10-18,Buahbatu,Makan di tempat,Matcha Latte,3,0,35000,105000,0,105000
+TRX-0595,2026-10-18,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0596,2026-10-18,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0597,2026-10-18,Braga,Bawa pulang,Caffe Latte,1,15,32000,32000,4800,27200
+TRX-0598,2026-10-18,Braga,Pesan antar,Americano,1,0,23000,23000,0,23000
+TRX-0599,2026-10-19,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0600,2026-10-19,Braga,Bawa pulang,Cappuccino,1,0,31000,31000,0,31000
+TRX-0601,2026-10-19,Dago,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0602,2026-10-19,Dago,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0603,2026-10-19,Dago,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0604,2026-10-19,Braga,Makan di tempat,Americano,2,10,23000,46000,4600,41400
+TRX-0605,2026-10-19,Braga,Makan di tempat,Americano,1,10,23000,23000,2300,20700
+TRX-0606,2026-10-19,Buahbatu,Bawa pulang,Matcha Latte,1,15,35000,35000,5250,29750
+TRX-0607,2026-10-19,Buahbatu,Makan di tempat,Cokelat,4,0,29000,116000,0,116000
+TRX-0608,2026-10-19,Dago,Pesan antar,Cokelat,3,0,29000,87000,0,87000
+TRX-0609,2026-10-20,Braga,Pesan antar,Matcha Latte,1,10,35000,35000,3500,31500
+TRX-0610,2026-10-20,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0611,2026-10-20,Dago,Makan di tempat,Matcha Latte,1,15,35000,35000,5250,29750
+TRX-0612,2026-10-20,Buahbatu,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0613,2026-10-20,Braga,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0614,2026-10-20,Dago,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0615,2026-10-20,Braga,Bawa pulang,Americano,1,0,23000,23000,0,23000
+TRX-0616,2026-10-20,Dago,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0617,2026-10-21,Braga,Makan di tempat,Kopi Susu Gula Aren,1,15,26000,26000,3900,22100
+TRX-0618,2026-10-21,Braga,Makan di tempat,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0619,2026-10-21,Braga,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0620,2026-10-21,Dago,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0621,2026-10-22,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0622,2026-10-22,Buahbatu,Pesan antar,Americano,1,0,23000,23000,0,23000
+TRX-0623,2026-10-22,Dago,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0624,2026-10-22,Braga,Makan di tempat,Cokelat,2,0,29000,58000,0,58000
+TRX-0625,2026-10-23,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,3,0,26000,78000,0,78000
+TRX-0626,2026-10-23,Braga,Makan di tempat,Matcha Latte,2,0,35000,70000,0,70000
+TRX-0627,2026-10-23,Dago,Pesan antar,Cokelat,2,15,29000,58000,8700,49300
+TRX-0628,2026-10-23,Dago,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0629,2026-10-23,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0630,2026-10-23,Dago,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0631,2026-10-23,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0632,2026-10-23,Buahbatu,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0633,2026-10-23,Buahbatu,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0634,2026-10-24,Dago,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0635,2026-10-24,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0636,2026-10-24,Dago,Bawa pulang,Croissant,1,0,25000,25000,0,25000
+TRX-0637,2026-10-24,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0638,2026-10-24,Dago,Pesan antar,Matcha Latte,1,15,35000,35000,5250,29750
+TRX-0639,2026-10-24,Braga,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0640,2026-10-24,Buahbatu,Pesan antar,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0641,2026-10-24,Buahbatu,Pesan antar,Cokelat,1,10,29000,29000,2900,26100
+TRX-0642,2026-10-25,Dago,Pesan antar,Americano,2,0,23000,46000,0,46000
+TRX-0643,2026-10-25,Dago,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0644,2026-10-25,Dago,Bawa pulang,Croissant,3,0,25000,75000,0,75000
+TRX-0645,2026-10-25,Braga,Pesan antar,Americano,1,0,23000,23000,0,23000
+TRX-0646,2026-10-25,Braga,Bawa pulang,Croissant,1,0,25000,25000,0,25000
+TRX-0647,2026-10-25,Buahbatu,Pesan antar,Cappuccino,1,10,31000,31000,3100,27900
+TRX-0648,2026-10-25,Buahbatu,Makan di tempat,Caffe Latte,2,15,32000,64000,9600,54400
+TRX-0649,2026-10-25,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0650,2026-10-25,Braga,Bawa pulang,Cappuccino,3,0,31000,93000,0,93000
+TRX-0651,2026-10-25,Buahbatu,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0652,2026-10-25,Buahbatu,Pesan antar,Americano,1,0,23000,23000,0,23000
+TRX-0653,2026-10-25,Buahbatu,Bawa pulang,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0654,2026-10-25,Dago,Makan di tempat,Croissant,1,10,25000,25000,2500,22500
+TRX-0655,2026-10-25,Buahbatu,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0656,2026-10-25,Dago,Pesan antar,Cappuccino,2,0,31000,62000,0,62000
+TRX-0657,2026-10-26,Dago,Makan di tempat,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0658,2026-10-26,Braga,Pesan antar,Cokelat,3,15,29000,87000,13050,73950
+TRX-0659,2026-10-26,Braga,Makan di tempat,Croissant,2,10,25000,50000,5000,45000
+TRX-0660,2026-10-26,Buahbatu,Pesan antar,Caffe Latte,4,15,32000,128000,19200,108800
+TRX-0661,2026-10-26,Braga,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0662,2026-10-26,Buahbatu,Makan di tempat,Cokelat,4,0,29000,116000,0,116000
+TRX-0663,2026-10-26,Dago,Bawa pulang,Kopi Susu Gula Aren,2,15,26000,52000,7800,44200
+TRX-0664,2026-10-26,Buahbatu,Pesan antar,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0665,2026-10-26,Dago,Makan di tempat,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0666,2026-10-27,Dago,Pesan antar,Croissant,1,0,25000,25000,0,25000
+TRX-0667,2026-10-27,Braga,Bawa pulang,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0668,2026-10-27,Buahbatu,Bawa pulang,Matcha Latte,2,0,35000,70000,0,70000
+TRX-0669,2026-10-27,Buahbatu,Pesan antar,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0670,2026-10-28,Dago,Bawa pulang,Cappuccino,1,0,31000,31000,0,31000
+TRX-0671,2026-10-28,Buahbatu,Bawa pulang,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0672,2026-10-28,Braga,Bawa pulang,Cokelat,1,0,29000,29000,0,29000
+TRX-0673,2026-10-28,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0674,2026-10-28,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0675,2026-10-28,Dago,Makan di tempat,Americano,1,0,23000,23000,0,23000
+TRX-0676,2026-10-28,Braga,Makan di tempat,Americano,2,0,23000,46000,0,46000
+TRX-0677,2026-10-29,Braga,Makan di tempat,Caffe Latte,1,10,32000,32000,3200,28800
+TRX-0678,2026-10-29,Braga,Bawa pulang,Matcha Latte,1,10,35000,35000,3500,31500
+TRX-0679,2026-10-29,Dago,Makan di tempat,Kopi Susu Gula Aren,4,0,26000,104000,0,104000
+TRX-0680,2026-10-29,Braga,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0681,2026-10-29,Dago,Bawa pulang,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0682,2026-10-29,Buahbatu,Makan di tempat,Cappuccino,2,0,31000,62000,0,62000
+TRX-0683,2026-10-29,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0684,2026-10-30,Dago,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0685,2026-10-30,Dago,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0686,2026-10-30,Buahbatu,Makan di tempat,Croissant,1,0,25000,25000,0,25000
+TRX-0687,2026-10-30,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0688,2026-10-30,Dago,Pesan antar,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0689,2026-10-30,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0690,2026-10-30,Braga,Makan di tempat,Kopi Susu Gula Aren,1,0,26000,26000,0,26000
+TRX-0691,2026-10-31,Braga,Pesan antar,Kopi Susu Gula Aren,2,0,26000,52000,0,52000
+TRX-0692,2026-10-31,Buahbatu,Pesan antar,Caffe Latte,1,15,32000,32000,4800,27200
+TRX-0693,2026-10-31,Braga,Bawa pulang,Caffe Latte,3,0,32000,96000,0,96000
+TRX-0694,2026-10-31,Braga,Makan di tempat,Cappuccino,1,0,31000,31000,0,31000
+TRX-0695,2026-10-31,Dago,Bawa pulang,Caffe Latte,2,0,32000,64000,0,64000
+TRX-0696,2026-10-31,Buahbatu,Makan di tempat,Matcha Latte,1,0,35000,35000,0,35000
+TRX-0697,2026-10-31,Braga,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
+TRX-0698,2026-10-31,Braga,Makan di tempat,Caffe Latte,1,0,32000,32000,0,32000
+TRX-0699,2026-10-31,Braga,Pesan antar,Cappuccino,1,10,31000,31000,3100,27900
+TRX-0700,2026-10-31,Dago,Makan di tempat,Cokelat,1,0,29000,29000,0,29000
